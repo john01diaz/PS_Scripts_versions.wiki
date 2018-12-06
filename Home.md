@@ -5,6 +5,11 @@ DSC
 
 Desired State Configuration for SQL Server builds. The following builds are supported
 
+Background:
+Part of DMTF - Distributed management task force, standard for management and interoperability of infrastructure, supported by HO, Dell, Vmware, Intel, Netapp plus others
+Standards include CIM - common information model, extensible schema that defines a common set of objects (such as storage or computers)  
+WS-MAN- Web services management, gives interoperability between managed resources and applications, identifies a core set of specifications and usage requirements to a common set of operations for all systems management. - this in fact use WinRM
+
 SQL Server any version from 2008r2 to 2016 
     Single default instance
     Single named instance
